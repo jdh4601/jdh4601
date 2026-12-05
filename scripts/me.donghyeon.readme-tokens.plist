@@ -5,6 +5,8 @@
   <key>Label</key><string>me.donghyeon.readme-tokens</string>
   <key>ProgramArguments</key>
   <array><string>/Users/jayden/Developer/jdh4601/scripts/sync_tokens.sh</string></array>
+  <key>EnvironmentVariables</key>
+  <dict><key>PATH</key><string>/opt/homebrew/bin:/usr/bin:/bin:/usr/sbin:/sbin</string></dict>
   <key>StartCalendarInterval</key>
   <dict><key>Weekday</key><integer>1</integer><key>Hour</key><integer>10</integer><key>Minute</key><integer>0</integer></dict>
   <key>StandardOutPath</key><string>/tmp/readme-tokens.log</string>
