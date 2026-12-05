@@ -43,7 +43,7 @@
 
 <!-- TOKENS:START -->
 <pre>
-  Claude Code      676.58M tokens
+  Claude Code      678.07M tokens
   Codex CLI          3.46B tokens
   -------------------------------
   total              4.14B tokens
