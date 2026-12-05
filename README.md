@@ -19,22 +19,7 @@
 > ```
 
 <pre>
-  <a href="https://donghyeon.me">website</a>  <a href="https://www.linkedin.com/in/donghyun10/">linkedin</a>  <a href="https://hynfinity.substack.com/">blog</a>  agents  projects
-</pre>
-
-> ```console
-> donghyeon@github:~$ cat agents
-> ```
-
-<pre>
-                         _
-   __ _  __ _  ___ _ __ | |_ ___
-  / _` |/ _` |/ _ \ '_ \| __/ __|
- | (_| | (_| |  __/ | | | |_\__ \
-  \__,_|\__, |\___|_| |_|\__|___/      - what writes my code now
-        |___/
-
-  + <a href="https://claude.com/claude-code">Claude Code</a>   + <a href="https://github.com/openai/codex">Codex CLI</a>   + Orca
+  <a href="https://donghyeon.me">website</a>  <a href="https://www.linkedin.com/in/donghyun10/">linkedin</a>  <a href="https://hynfinity.substack.com/">blog</a>  tokens  projects
 </pre>
 
 > ```console
