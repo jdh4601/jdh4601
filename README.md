@@ -23,12 +23,6 @@
 </pre>
 
 > ```console
-> donghyeon@github:~$ tokens --all-time
-> ```
-
-<a href="https://tokscale.ai/u/jdh4601"><img src="https://tokscale.ai/api/embed/jdh4601/svg?template=terminal&color=green" alt="Tokscale stats for @jdh4601" width="100%" /></a>
-
-> ```console
 > donghyeon@github:~$ ls projects
 > ```
 
@@ -37,3 +31,9 @@
 + <a href="https://github.com/spea-King/Front/tree/main/interview-app">Interview App</a>   - AI interview practice platform
 + <a href="https://github.com/jdh4601/2025_UNITHON_TEAM_9_FE.git">Chakboot</a>        - AI-assisted virtual fitting service
 </pre>
+
+> ```console
+> donghyeon@github:~$ tokens --all-time
+> ```
+
+<a href="https://tokscale.ai/u/jdh4601"><img src="https://tokscale.ai/api/embed/jdh4601/svg?template=terminal&color=green" alt="Tokscale stats for @jdh4601" width="100%" /></a>
