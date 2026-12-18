@@ -26,16 +26,7 @@
 > donghyeon@github:~$ tokens --all-time
 > ```
 
-<!-- TOKENS:START -->
-<pre>
-  Claude Code      678.07M tokens
-  Codex CLI          3.46B tokens
-  -------------------------------
-  total              4.14B tokens
-
-  since 2026-09-01 · updated 2026-12-05 · cache tokens included
-</pre>
-<!-- TOKENS:END -->
+<a href="https://tokscale.ai/u/jdh4601"><img src="https://tokscale.ai/api/embed/jdh4601/svg?template=terminal&color=green" alt="Tokscale stats for @jdh4601" /></a>
 
 > ```console
 > donghyeon@github:~$ ls projects
